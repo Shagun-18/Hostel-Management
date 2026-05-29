@@ -9,7 +9,7 @@ function App() {
     <div className="h-screen bg-black flex justify-center items-center">
 
       <h1 className="text-5xl text-red-500">
-        Tailwind Working
+        Tailwind Working shagun
       </h1>
 
     </div>
